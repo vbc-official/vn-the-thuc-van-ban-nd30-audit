@@ -1,0 +1,17 @@
+{
+  "name": "vn-the-thuc-van-ban-nd30-audit",
+  "displayName": "Kiểm tra và Chuẩn hóa Kỹ thuật Trình bày Văn bản Hành chính theo Nghị định 30/2020/NĐ-CP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-the-thuc-van-ban-nd30-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm tra và Chuẩn hóa Kỹ thuật Trình bày Văn bản Hành chính theo Nghị định 30/2020/NĐ-CP - Kiểm soát 100% thông số khổ giấy A4 (210 x 297 mm) | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-the-thuc-van-ban-nd30-audit cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-the-thuc-van-ban-nd30-audit"
+  ]
+}
